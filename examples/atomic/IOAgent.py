@@ -20,8 +20,8 @@ def main():
         "type": "atomic",
         "agent_class": "FunctionCallingAgent",
         "meta_data":{},
-        "tool_names": ["read_file", "write_to_file", "generate_and_download_image"],
-        "system_prompt": "You are an ai agent, Read or write content from/to a file, or generate and save an image using text input",
+        "tool_names": ["read_file", "write_to_file"],
+        "system_prompt": "You are an ai agent, Read or write content from/to a file",
         "agent_description": None,
         "parameter_description": None,
     }

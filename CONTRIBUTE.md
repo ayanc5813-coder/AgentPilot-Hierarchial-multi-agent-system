@@ -1,4 +1,4 @@
-# How to contribute to LiteMultiAgent
+# How to contribute to AgentPilot
 
 ## 🚀 1. Submitting Changes
 

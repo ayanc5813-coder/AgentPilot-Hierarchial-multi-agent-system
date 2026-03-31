@@ -1,5 +1,5 @@
 log/
-litemultiagent.egg-info
+agent.egg-info
 build
 dist
 log.txt
